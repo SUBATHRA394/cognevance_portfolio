@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subathra S | Front-end developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#home">Subathra S</a>
+  <button id="toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Education</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+  <section id="home" class="hero">
+    <div>
+      <h1>Hi, I’m<br>Subathra&nbsp;S.</h1>
+      <p class="lead">Front-end developer and MCA student from Rajapalayam, building responsive, user-friendly web applications that solve real problems.</p>
+      <a class="btn" href="#projects">View my projects</a>
+    </div>
+    <figure class="photo"><span>S</span><img src="photo.jpg" alt="Subathra S" onerror="this.remove()"></figure>
+  </section>
+  <section id="about">
+    <h2>About me</h2>
+    <p>I am pursuing an MCA at Mepco Schlenk Engineering College. My focus is front-end development, supported by practical experience with PHP, MySQL and API integration. I am seeking an opportunity to strengthen my skills and contribute to a development team.</p>
+  </section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="life">
+      <div>
+        <h3>LifeStream</h3>
+        <p>A blood bank and donor management system that connects donors with recipients and handles emergency requests.</p>
+        <ul><li>Live Donor Radar with Google Maps API to find nearby donors</li><li>90-day donation gap filter in PHP</li><li>7-table MySQL database</li></ul>
+        <p class="tech">HTML, CSS, JavaScript, PHP, MySQL, XAMPP</p>
+      </div>
+      <div class="demo">
+        <h4>Try the 90-day filter</h4>
+        <p>A JavaScript demo of the date-gap rule.</p>
+        <label for="last">Last donation date</label>
+        <input type="date" id="last">
+        <output id="result" aria-live="polite">Pick a date to check.</output>
+      </div>
+    </article>
+    <article>
+      <h3>Student Result Management System</h3>
+      <p>A portal that automates GPA calculation and grade processing, with separate administrator and student logins, instant mark search and a 6-table MySQL database.</p>
+      <p class="tech">HTML, CSS, JavaScript, PHP, MySQL</p>
+    </article>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="tabs">
+      <button class="on" data-s="HTML5, CSS3, JavaScript, Bootstrap, UX/UI design principles">Interface</button>
+      <button data-s="PHP, Node.js, HTTP request and response, CRUD">Backend</button>
+      <button data-s="Java, Python, C, C++">Languages</button>
+      <button data-s="MySQL, SQL, database design">Database</button>
+      <button data-s="Git, GitHub, Jenkins, Docker, VS Code, XAMPP, Postman">Tools</button>
+    </div>
+    <p id="skill" aria-live="polite">HTML5, CSS3, JavaScript, Bootstrap, UX/UI design principles</p>
+  </section>
+  <section id="journey">
+    <h2>Education and certificates</h2>
+    <dl>
+      <dt>2025 – 2027</dt><dd>MCA, Mepco Schlenk Engineering College. CGPA 7.60</dd>
+      <dt>Bachelor’s</dt><dd>BSc CS, A.K.D. Dharma Raja Arts and Science College for Women. CGPA 7.30</dd>
+    </dl>
+    <ul><li>NPTEL (IIT Kharagpur): Introduction to Internet of Things, Elite (64%)</li><li>HackerRank: Python (Basic)</li><li>Infosys Springboard: Programming Using Java</li><li>Forage: Tata Cybersecurity Analyst job simulation</li><li>Forage: Resume Writing with AI Support job simulation</li></ul>
+  </section>
+  <section id="contact">
+    <h2>Get in touch</h2>
+    <p>I am open to entry-level roles and internships in front-end development.</p>
+    <a class="btn" href="mailto:ssubathra.394@gmail.com">ssubathra.394@gmail.com</a>
+    <p><a id="linkedin" href="https://www.linkedin.com/in/subathra-s-aa0687378/">LinkedIn profile</a></p>
+  </section>
+</main>
+<footer>© 2026 Subathra S. Languages: English and Tamil.</footer>
+<script src="script.js"></script>
+</body>
+</html>
